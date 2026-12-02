@@ -4,7 +4,7 @@ const DIRECTION_IN = document.getElementById('direction');
 const ACCEPT_BTN = document.getElementById('accept');
 
 if(NAME_IN) {
-    NAME_IN.onchange = () => {
+    NAME_IN.onkeyup = () => {
         var text = NAME_IN.value.trim();
         SUNRAME_IN.disabled = text === '';
         if(text === '') {
@@ -15,7 +15,7 @@ if(NAME_IN) {
 }
 
 if(SUNRAME_IN) {
-    SUNRAME_IN.onchange = () => {
+    SUNRAME_IN.onkeyup = () => {
         var text = SUNRAME_IN.value.trim();
         DIRECTION_IN.disabled = text === '';
         if(text === '') {
@@ -25,7 +25,7 @@ if(SUNRAME_IN) {
 }
 
 if(DIRECTION_IN) {
-    DIRECTION_IN.onchange = () => {
+    DIRECTION_IN.onkeyup = () => {
         var text = DIRECTION_IN.value.trim();
         ACCEPT_BTN.disabled = text === '';
     }
