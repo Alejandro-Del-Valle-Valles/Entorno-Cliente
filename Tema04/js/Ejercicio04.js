@@ -13,11 +13,11 @@ if(REGISTER_BTN) {
         var name = NAME_IN.value.trim();
         var surname = SURNAME_IN.value.trim();
         var direction = DIRECTION_IN.value.trim();
-        var numStr = NUM_IN.value.trim(); //TODO Validar que no esté vacío
-        var num = NUM_IN.value.trim().match(/\d/) ? parseInt(NUM_IN.value) : undefined;
+        var numStr = NUM_IN.value.trim();
+        var num = numStr.match(/\d/) ? parseInt(numStr) : undefined;
         NAME_ERR.style.display = name === '' ? 'inline' : 'none';
         SURNAME_ERR.style.display = surname === '' ? 'inline' : 'none';
         DIRECTION_ERR.style.display = direction === '' ? 'inline' : 'none';
-        NUM_ERR.style.display = num !== undefined ? 'inline' : 'none';
+        NUM_ERR.style.display = num === undefined ? 'inline' : 'none';
     }
 }
