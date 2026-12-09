@@ -1,0 +1,11 @@
+.line {
+    border-bottom: 1px solid black;
+    margin: 5px;
+}
+
+.square {
+    height: 150px;
+    width: 150px;
+    border: 1px solid black;
+    margin: 5px;
+}
