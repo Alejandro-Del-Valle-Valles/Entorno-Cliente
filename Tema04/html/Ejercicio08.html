@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <title>Ejercicio 08</title>
+</head>
+<body>
+    <main class="flex-grow-1">
+        <div class="container">
+            <form name="myForm" action="">
+                <div class="container">
+                    <div class="row m-2">
+                        <div class="col-3">
+                            <select name="productSelect" class="form-select">
+                                <option value="default" selected>Seleccione un producto</option>
+                                <option value="p-01">Producto 1</option>
+                                <option value="p-02">Producto 2</option>
+                                <option value="p-03">Producto 3</option>
+                            </select>
+                        </div>
+                        <div class="col-3">
+                            <select name="amountSelect" class="form-select" disabled>
+                                <option value="default" selected>Seleccione una cantidad</option>
+                                <option value="c-5">5 unidades</option>
+                                <option value="c-10">10 unidades</option>
+                                <option value="c-15">15 unidades</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="row m-2 col-6">
+                        <input type="button" class="btn btn-success" value="Enviar" name="send" disabled>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </main>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+</body>
+<script src="../js/Ejercicio08.js"></script>
+</html>
+<!--Author:  Lua DeVV -->
