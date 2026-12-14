@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <title>Ejercicio Select</title>
+</head>
+<body>
+    <main class="flex-grow-1">
+        <div class="container">
+            <form action="" name="selectForm">
+                <!-- Input Section -->
+                <div class="row m-1">
+                    <label class="form-label col-2">Introduzca texto: </label>
+                    <input type="text" class="col-4 mx-1" name="textAddInput">
+                    <input type="button" name="addBtn" class="btn btn-success col-1 mx-1" value="Añadir" disabled>
+                </div>
+                
+                <!-- Selects and Navigation Section-->
+                <div class="row">
+                    <div class="col-2 mx-1">
+                        <select name="leftSelect" class="form-select" multiple>
+                            <!-- Options of Left Select -->
+                        </select>
+                    </div>
+                    <div class="d-flex justify-content-center align-items-center col-4 mx-1">
+                        <input type="button" name="btnToRigth" value=">>" class="btn btn-primary mx-1">
+                        <input type="button" name="btnToLeft" value="<<" class="btn btn-primary mx-1">
+                        <input type="button" name="copyAllToRigth" value=">>|" class="btn btn-primary mx-1">
+                        <input type="button" name="copyAllToLeft" value="|<<" class="btn btn-primary mx-1">
+                        <input type="button" name="deleteRigth" value="X1" class="btn btn-primary mx-1">
+                        <input type="button" name="deleteLeft" value="X2" class="btn btn-primary mx-1">
+                    </div>
+                    <div class="col-2 mx-1">
+                        <select name="rigthSelect" class="form-select" multiple>
+                            <!-- Options of Left Select -->
+                        </select>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </main>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+</body>
+<script src="../js/Select.js"></script>
+</html>
+<!--Author: Lua DeVV -->
