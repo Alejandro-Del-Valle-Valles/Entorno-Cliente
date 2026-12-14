@@ -16,15 +16,35 @@ if(SELECT_FORM.addBtn) {
     }
 }
 
-if(SELECT_FORM.copyAllToRigth) {
-    SELECT_FORM.copyAllToRigth.onclick = () => {
+if (SELECT_FORM.moveToRigth) {
+    SELECT_FORM.moveToRigth.onclick = () => {
+        var selectedOptions = SELECT_FORM.leftSelect.selectedOptions;
+        for (var i = 0; i < selectedOptions.length; i++) {
+            SELECT_FORM.rigthSelect.add(selectedOptions[i]);
+        }
+    };
+}
+
+if (SELECT_FORM.moveToLeft) {
+    SELECT_FORM.moveToLeft.onclick = () => {
+        var selectedOptions = SELECT_FORM.rigthSelect.selectedOptions;
+        for (var i = 0; i < selectedOptions.length; i++) {
+            SELECT_FORM.leftSelect.add(selectedOptions[i]);
+        }
+    };
+}
+
+if(SELECT_FORM.moveAllToRigth) {
+    SELECT_FORM.moveAllToRigth.onclick = () => {
         SELECT_FORM.rigthSelect.innerHTML = SELECT_FORM.leftSelect.innerHTML;
+        SELECT_FORM.leftSelect.innerHTML = '';
     }
 }
 
-if(SELECT_FORM.copyAllToLeft) {
-    SELECT_FORM.copyAllToLeft.onclick = () => {
+if(SELECT_FORM.moveAllToLeft) {
+    SELECT_FORM.moveAllToLeft.onclick = () => {
         SELECT_FORM.leftSelect.innerHTML = SELECT_FORM.rigthSelect.innerHTML;
+        SELECT_FORM.rigthSelect.innerHTML = '';
     }
 }
 
